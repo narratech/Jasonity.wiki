@@ -1,0 +1,1 @@
+Esta es una pequeña guía que explica los problemas que hemos encontrado al traducir código java a c# y cómo los hemos solucionado. 
