@@ -1,4 +1,4 @@
-Esta es una pequeña guía que explica los problemas que hemos encontrado al traducir código java a c# y cómo los hemos solucionado. Está organizada según el orden alfabético:
+Esta es una pequeña guía que explica las dificultades que hemos encontrado al traducir código Java a C# para Unity y cómo los hemos resuelto. Está organizada según el orden alfabético de las expresiones encontradas:
 
 | Expresión Java   | Expresión C#/Unity   | Explicaciones y comentarios  |
 | ---------------- |:--------------------:| ----------------------------:| 
