@@ -3,6 +3,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | Expresión Java   | Expresión C#/Unity   | Explicaciones y comentarios  |
 | ---------------- |:--------------------:| ----------------------------:| 
 | boolean          | bool                 | Ojo que es muy fácil de olvidarse de ir cambiando esto |
+| Collection (size)| ICollection (Count)  | Además Count es una propiedad y no lleva paréntesis |
 | Collections (unmodifiableSet) | -                 | Por ahora podemos ignorar la transformación de conjuntos a conjuntos inmutables porque ReadOnlyCollection sólo funciona sobre listas. Si lo vemos necesario una opción será crear [nuestro propio tipo ReadOnlySet] (https://stackoverflow.com/questions/36815062/c-sharp-hashsett-read-only-workaround). Parece que ya hay una ampliación de C# donde existe [ImmutableHashSet](https://docs.microsoft.com/es-es/dotnet/api/system.collections.immutable.immutablehashset-1?view=netcore-2.2). |
 | LinkedHashSet    | HashSet              | Es una conversión aproximada, únicamente. Una alternativa interesante para obtener las ventajas de una lista enlazada sería crear [nuestro propio tipo LinkedHashSet](https://stackoverflow.com/questions/9346526/what-is-the-equivalent-of-linkedhashset-java-in-c) |
 | Object           | object               | En C# object en minúscula es el alias recomendado para System.Object |
