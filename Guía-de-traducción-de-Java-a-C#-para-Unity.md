@@ -17,4 +17,5 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | Set              | ISet                 | Importante recordar que los interfaces en C# empiezan por I |
 | Set (addAll)     | ISet (UnionWith)     | Parece el método equivalente |
 | String           | string               | En C# string en minúscula es el alias recomendado para System.String |
-|                  |                      |                             |                     
+| Clonable         | IClonable            | Parece la interfaz equivalente                       |
+| Iterator<>       | IEnumerator          | Misma utilidad pero con algunas funciones diferentes|   
