@@ -23,5 +23,6 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | Object           | object               | En C# object en minúscula es el alias recomendado para System.Object |
 | Set              | ISet                 | Importante recordar que los interfaces en C# empiezan por I |
 | Set (addAll)     | ISet (UnionWith)     | Parece el método equivalente |
+| static final     | static readonly      | En general, aunque para tipos básicos que sean "constantes de verdad" se puede usar const | 
 | String           | string               | En C# string en minúscula es el alias recomendado para System.String |
 | System.out (print/println) | System.Diagnostics.Debug (Write/WriteLine) | Si se quiere escribir en la consola de Unity es con print (alias de Debug.Log) | 
