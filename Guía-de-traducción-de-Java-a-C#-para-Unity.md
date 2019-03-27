@@ -8,14 +8,15 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | Collection       | ICollection          | Importante recordar que los interfaces en C# empiezan por I |
 | Collection (size)| ICollection (Count)  | Además Count es una propiedad y no lleva paréntesis |
 | Collections (unmodifiableSet) | -                 | Por ahora podemos ignorar la transformación de conjuntos a conjuntos inmutables porque ReadOnlyCollection sólo funciona sobre listas. Si lo vemos necesario una opción será crear [nuestro propio tipo ReadOnlySet](https://stackoverflow.com/questions/36815062/c-sharp-hashsett-read-only-workaround). Parece que ya hay una ampliación de C# donde existe [ImmutableHashSet](https://docs.microsoft.com/es-es/dotnet/api/system.collections.immutable.immutablehashset-1?view=netcore-2.2). |
-| equals           | Equals (x2)          | Lo suyo es crear dos métodos, un Equals(T loquesea) y otro Equals(object obj) que llama al primer méteodo  |
+| Clonable         | IClonable            | Parece la interfaz equivalente       | 
+| equals           | Equals (x2)          | Lo suyo es crear dos métodos, un Equals(T loquesea) y otro Equals(object obj) que llama al primer método  |
 | for ( : )         | foreach ( in )          | Importante para todo objeto que vaya a ser comparado con otro |
 | hashCode         | GetHashCode          | Importante para todo objeto que vaya a ser comparado con otro |
 | instanceof       | is                   | En C# is es preferible a typeof porque no exige que el tipo sea exacto, admite subclases |
+| Iterator         | IEnumerator          | Misma utilidad pero con algunas funciones diferentes |   
 | LinkedHashSet    | HashSet              | Es una conversión aproximada, únicamente. Una alternativa interesante para obtener las ventajas de una lista enlazada sería crear [nuestro propio tipo LinkedHashSet](https://stackoverflow.com/questions/9346526/what-is-the-equivalent-of-linkedhashset-java-in-c) |
 | Object           | object               | En C# object en minúscula es el alias recomendado para System.Object |
 | Set              | ISet                 | Importante recordar que los interfaces en C# empiezan por I |
 | Set (addAll)     | ISet (UnionWith)     | Parece el método equivalente |
 | String           | string               | En C# string en minúscula es el alias recomendado para System.String |
-| Clonable         | IClonable            | Parece la interfaz equivalente                       |
-| Iterator<>       | IEnumerator          | Misma utilidad pero con algunas funciones diferentes|   
+| System.out (print/println) | System.Diagnostics.Debug (Write/WriteLine) | Si se quiere escribir en la consola de Unity es con print (alias de Debug.Log) | 
