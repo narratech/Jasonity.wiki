@@ -4,6 +4,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | ---------------- |:--------------------:| ----------------------------:| 
 | @Override        | override             | En C# el sobreescribir no es una anotación sino un modificador del método |
 | (T)              | as T                 | Esta es la forma elegante de hacer el casting en C# |
+| <A, B>           | Tuple<A, B>          | Aunque en la versión más actual de C#/Unity se pueden hacer tuplas directamente así (A a, B b) |
 | boolean          | bool                 | Ojo que es muy fácil de olvidarse de ir cambiando esto |
 | Collection       | ICollection          | Importante recordar que los interfaces en C# empiezan por I |
 | Collection (size)| ICollection (Count)  | Además Count es una propiedad y no lleva paréntesis |
