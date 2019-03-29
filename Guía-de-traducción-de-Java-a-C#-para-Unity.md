@@ -9,6 +9,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | A<? extends T>   | A<R> where R : T     | Son las llamadas "restricciones de tipo genérico". Tiene que ver con el tema de la [covarianza y contravarianza de tipos](https://en.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science)) |
 | Arrays (asList)  | ToList                 | Método que tienen todos los arrays en C# cuando se usa System.Linq |
 | boolean          | bool                 | Ojo que es muy fácil de olvidarse de ir cambiando esto |
+| Character        | Char                 | Tipo para caracteres alfanuméricos |
 | Collection       | ICollection          | Importante recordar que los interfaces en C# empiezan por I |
 | Collection (size)| ICollection (Count)  | Además Count es una propiedad y no lleva paréntesis |
 | Collections (unmodifiableSet) | -                 | Por ahora podemos ignorar la transformación de conjuntos a conjuntos inmutables porque ReadOnlyCollection sólo funciona sobre listas. Si lo vemos necesario una opción será crear [nuestro propio tipo ReadOnlySet](https://stackoverflow.com/questions/36815062/c-sharp-hashsett-read-only-workaround). Parece que ya hay una ampliación de C# donde existe [ImmutableHashSet](https://docs.microsoft.com/es-es/dotnet/api/system.collections.immutable.immutablehashset-1?view=netcore-2.2). |
