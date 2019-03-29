@@ -15,6 +15,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | Collections (unmodifiableSet) | -                 | Por ahora podemos ignorar la transformación de conjuntos a conjuntos inmutables porque ReadOnlyCollection sólo funciona sobre listas. Si lo vemos necesario una opción será crear [nuestro propio tipo ReadOnlySet](https://stackoverflow.com/questions/36815062/c-sharp-hashsett-read-only-workaround). Parece que ya hay una ampliación de C# donde existe [ImmutableHashSet](https://docs.microsoft.com/es-es/dotnet/api/system.collections.immutable.immutablehashset-1?view=netcore-2.2). |
 | Clonable         | IClonable            | Parece la interfaz equivalente       | 
 | equals           | Equals (x2)          | Lo suyo es crear dos métodos, un Equals(T loquesea) y otro Equals(object obj) que llama al primer método  |
+| enum             | enum + extension methods + custom attributes | Lo suyo es ver la explicación detallada de [cómo hacer enumerados tan expresivos como los de Java con un ejemplo](https://stackoverflow.com/questions/469287/c-sharp-vs-java-enum-for-those-new-to-c)
 | extends          | :                    | El primero en la lista de tipos puede ser una clase abstracta, el resto interfaces |
 | for ( : )        | foreach ( in )       | Importante para todo objeto que vaya a ser comparado con otro |
 | hashCode         | GetHashCode          | Importante para todo objeto que vaya a ser comparado con otro |
