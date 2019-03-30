@@ -23,6 +23,8 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | instanceof       | is                   | En C# is es preferible a typeof porque no exige que el tipo sea exacto, admite subclases |
 | Iterator         | IEnumerator          | Misma utilidad pero con algunas funciones diferentes |   
 | LinkedHashSet    | HashSet              | Es una conversión aproximada, únicamente. Una alternativa interesante para obtener las ventajas de una lista enlazada sería crear [nuestro propio tipo LinkedHashSet](https://stackoverflow.com/questions/9346526/what-is-the-equivalent-of-linkedhashset-java-in-c) |
+| List              | IList                 | Importante recordar que los interfaces en C# empiezan por I |
+| List (isEmpty)     | IList (Count == 0)     | Porque no hay método equivalente | 
 | Object           | object               | En C# object en minúscula es el alias recomendado para System.Object |
 | Set              | ISet                 | Importante recordar que los interfaces en C# empiezan por I |
 | Set (addAll)     | ISet (UnionWith)     | Parece el método equivalente |
