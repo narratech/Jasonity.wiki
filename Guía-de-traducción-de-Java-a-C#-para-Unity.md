@@ -29,3 +29,4 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | static final     | static readonly      | En general, aunque para tipos básicos que sean "constantes de verdad" se puede usar const | 
 | String           | string               | En C# string en minúscula es el alias recomendado para System.String |
 | System.out (print/println) | System.Diagnostics.Debug (Write/WriteLine) | Si se quiere escribir en la consola de Unity es con print (alias de Debug.Log) | 
+|getClass          | GetType              | No existe getClass en C# y esto es en lo que coinciden la mayoría de miembros de StackOverflow
