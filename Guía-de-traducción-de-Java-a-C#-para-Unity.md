@@ -8,6 +8,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | A...              | params A[]          | Estos son los llamados argumentos variables (varargs) que puede recibir un método y que existen tanto en Java como en C# |
 | A<? extends T>   | A<R> where R : T     | Son las llamadas "restricciones de tipo genérico". Tiene que ver con el tema de la [covarianza y contravarianza de tipos](https://en.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science)) |
 | Arrays (asList)  | ToList                 | Método que tienen todos los arrays en C# cuando se usa System.Linq |
+| ArrayList        | List                 | El ArrayList que tiene C# desde su creación está obsoleto hoy día |
 | boolean          | bool                 | Ojo que es muy fácil de olvidarse de ir cambiando esto |
 | Character        | Char                 | Tipo para caracteres alfanuméricos |
 | Collection       | ICollection          | Importante recordar que los interfaces en C# empiezan por I |
