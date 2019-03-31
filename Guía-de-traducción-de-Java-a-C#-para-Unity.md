@@ -5,8 +5,9 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | @Override        | override             | En C# el sobreescribir no es una anotación sino un modificador del método. Hay que tener en cuenta que el método sea abstracto o virtual para que se pueda sobreescribir luego |
 | (T)              | as T                 | Esta es la forma elegante de hacer el casting en C# |
 | <A, B>           | Tuple<A, B>          | Aunque en la versión más actual de C#/Unity se pueden hacer tuplas directamente así (A a, B b) |
-| A...              | params A[]          | Estos son los llamados argumentos variables (varargs) que puede recibir un método y que existen tanto en Java como en C# |
 | A<? extends T>   | A<R> where R : T     | Son las llamadas "restricciones de tipo genérico". Tiene que ver con el tema de la [covarianza y contravarianza de tipos](https://en.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science)) |
+| A.class.getSimpleName() | nameof(A) | Creo que devuelve el nombre corto de la clase |
+| A...              | params A[]          | Estos son los llamados argumentos variables (varargs) que puede recibir un método y que existen tanto en Java como en C# |
 | Arrays (asList)  | ToList                 | Método que tienen todos los arrays en C# cuando se usa System.Linq |
 | ArrayList        | List                 | El ArrayList que tiene C# desde su creación está obsoleto hoy día |
 | boolean          | bool                 | Ojo que es muy fácil de olvidarse de ir cambiando esto |
