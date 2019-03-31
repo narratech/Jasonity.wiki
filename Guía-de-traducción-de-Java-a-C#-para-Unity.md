@@ -23,6 +23,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | hashCode         | GetHashCode          | Importante para todo objeto que vaya a ser comparado con otro |
 | HashMap     | Dictionary     | Con LinkedHashMap también traduciríamos a Dictionary, entiendo. Aunque existen algunas [diferencias a la hora de usarlo](https://stackoverflow.com/questions/1273139/c-sharp-java-hashmap-equivalent) | 
 | instanceof       | is                   | En C# is es preferible a typeof porque no exige que el tipo sea exacto, admite subclases |
+| interface (static final) | static class (static readonly) | En C# no se pueden poner constantes en las interfaces |
 | Iterator         | IEnumerator          | Misma utilidad pero con algunas funciones diferentes |   
 | LinkedHashSet    | HashSet              | Es una conversión aproximada, únicamente. Una alternativa interesante para obtener las ventajas de una lista enlazada sería crear [nuestro propio tipo LinkedHashSet](https://stackoverflow.com/questions/9346526/what-is-the-equivalent-of-linkedhashset-java-in-c) |
 | List              | IList                 | Importante recordar que los interfaces en C# empiezan por I |
