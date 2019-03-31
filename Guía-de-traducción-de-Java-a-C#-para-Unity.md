@@ -1,4 +1,4 @@
-Esta es una pequeña guía que explica las dificultades que hemos encontrado al traducir código Java a C# para Unity y cómo los hemos resuelto. Está organizada según el orden alfabético de las expresiones encontradas:
+Esta es una pequeña guía que explica las dificultades que hemos encontrado al traducir código Java a C# para Unity y cómo los hemos resuelto. Está organizada según **el orden alfabético** de las expresiones encontradas:
 
 | Expresión Java   | Expresión C#/Unity   | Explicaciones y comentarios  |
 | ---------------- |:--------------------:| ----------------------------:| 
@@ -28,10 +28,10 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | List (isEmpty)     | IList (Count == 0)     | Porque no hay método equivalente | 
 | Map              | IDictionary          | Importante recordar que los interfaces en C# empiezan por I |
 | Object           | object               | En C# object en minúscula es el alias recomendado para System.Object |
+| Object (getClass) | Object (GetType)    | El equivalente en C# |
 | RuntimeException | Exception  | Porque creo que en C# no hay obligación de capturar las excepciones en general |
 | Set              | ISet                 | Importante recordar que los interfaces en C# empiezan por I |
 | Set (addAll)     | ISet (UnionWith)     | Parece el método equivalente |
 | static final     | static readonly      | En general, aunque para tipos básicos que sean "constantes de verdad" se puede usar const | 
 | String           | string               | En C# string en minúscula es el alias recomendado para System.String |
 | System.out (print/println) | System.Diagnostics.Debug (Write/WriteLine) | Si se quiere escribir en la consola de Unity es con print (alias de Debug.Log) | 
-|getClass          | GetType              | No existe getClass en C# y esto es en lo que coinciden la mayoría de miembros de StackOverflow
