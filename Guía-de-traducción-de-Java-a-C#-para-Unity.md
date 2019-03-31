@@ -2,7 +2,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 
 | Expresión Java   | Expresión C#/Unity   | Explicaciones y comentarios  |
 | ---------------- |:--------------------:| ----------------------------:| 
-| @Override        | override             | En C# el sobreescribir no es una anotación sino un modificador del método |
+| @Override        | override             | En C# el sobreescribir no es una anotación sino un modificador del método. Hay que tener en cuenta que el método sea abstracto o virtual para que se pueda sobreescribir luego |
 | (T)              | as T                 | Esta es la forma elegante de hacer el casting en C# |
 | <A, B>           | Tuple<A, B>          | Aunque en la versión más actual de C#/Unity se pueden hacer tuplas directamente así (A a, B b) |
 | A...              | params A[]          | Estos son los llamados argumentos variables (varargs) que puede recibir un método y que existen tanto en Java como en C# |
