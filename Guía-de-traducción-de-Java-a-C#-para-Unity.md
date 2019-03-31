@@ -28,6 +28,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | List (isEmpty)     | IList (Count == 0)     | Porque no hay método equivalente | 
 | Map              | IDictionary          | Importante recordar que los interfaces en C# empiezan por I |
 | Object           | object               | En C# object en minúscula es el alias recomendado para System.Object |
+| RuntimeException | Exception  | Porque creo que en C# no hay obligación de capturar las excepciones en general |
 | Set              | ISet                 | Importante recordar que los interfaces en C# empiezan por I |
 | Set (addAll)     | ISet (UnionWith)     | Parece el método equivalente |
 | static final     | static readonly      | En general, aunque para tipos básicos que sean "constantes de verdad" se puede usar const | 
