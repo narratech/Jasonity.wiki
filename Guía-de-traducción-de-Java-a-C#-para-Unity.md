@@ -17,7 +17,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | Clonable         | IClonable            | Parece la interfaz equivalente       | 
 | equals           | Equals (x2)          | Lo suyo es crear dos métodos, un Equals(T loquesea) y otro Equals(object obj) que llama al primer método  |
 | enum             | Clase inmutable con sus ejemplares estáticos y de sólo lectura | Aquí hablan de enum + extension methods + custom attributes, con un ejemplo y una explicación detallada de [cómo hacer enumerados tan expresivos como los de Java](https://stackoverflow.com/questions/469287/c-sharp-vs-java-enum-for-those-new-to-c)
-| extends          | :                    | El primero en la lista de tipos puede ser una clase abstracta, el resto interfaces |
+| extends          | :                    | El primero en la lista de tipos separados por comas puede ser una clase abstracta, el resto interfaces |
 | for ( : )        | foreach ( in )       | Importante para todo objeto que vaya a ser comparado con otro |
 | hashCode         | GetHashCode          | Importante para todo objeto que vaya a ser comparado con otro |
 | HashMap     | Dictionary     | Aunque existen algunas [diferencias a la hora de usarlo](https://stackoverflow.com/questions/1273139/c-sharp-java-hashmap-equivalent) | 
