@@ -29,7 +29,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | Map              | IDictionary          | Importante recordar que los interfaces en C# empiezan por I |
 | Object           | object               | En C# object en minúscula es el alias recomendado para System.Object |
 | Object (getClass) | Object (GetType)    | El equivalente en C# |
-| Reader | TextReader | Curiosamente una variable TextReader no puede ser null, hay que usar TextReader.Null |
+| Reader | TextReader | Y luego se usan subclases como StringReader o StreamReader |
 | RuntimeException | Exception  | Porque creo que en C# no hay obligación de capturar las excepciones en general |
 | Set              | ISet                 | Importante recordar que los interfaces en C# empiezan por I |
 | Set (addAll)     | ISet (UnionWith)     | Parece el método equivalente |
