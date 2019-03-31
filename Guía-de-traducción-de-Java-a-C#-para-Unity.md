@@ -34,4 +34,5 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | Set (addAll)     | ISet (UnionWith)     | Parece el método equivalente |
 | static final     | static readonly      | En general, aunque para tipos básicos que sean "constantes de verdad" se puede usar const | 
 | String           | string               | En C# string en minúscula es el alias recomendado para System.String |
+| super()          | : base()               | Además esto se añade a la cabecera del método, antes del cuerpo del método |
 | System.out (print/println) | System.Diagnostics.Debug (Write/WriteLine) | Si se quiere escribir en la consola de Unity es con print (alias de Debug.Log) | 
