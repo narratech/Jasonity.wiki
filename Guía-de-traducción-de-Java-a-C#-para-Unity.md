@@ -28,6 +28,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | List              | IList                 | Importante recordar que los interfaces en C# empiezan por I |
 | List (isEmpty)     | IList (Count == 0)     | Porque no hay método equivalente | 
 | Map              | IDictionary          | Importante recordar que los interfaces en C# empiezan por I |
+| Map (keySet)     | IDictionary (Keys)         | El atributo equivalente en C# |
 | Object           | object               | En C# object en minúscula es el alias recomendado para System.Object |
 | Object (getClass) | Object (GetType)    | El equivalente en C#. Luego tienes el atributo Name para conseguir el nombre |
 | Reader | TextReader | Y luego se usan subclases como StringReader o StreamReader |
