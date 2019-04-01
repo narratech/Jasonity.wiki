@@ -40,3 +40,4 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | String           | string               | En C# string en minúscula es el alias recomendado para System.String |
 | super()          | : base()               | Además esto se añade a la cabecera del método, antes del cuerpo del método |
 | System.out (print/println) | System.Diagnostics.Debug (Write/WriteLine) | Si se quiere escribir en la consola de Unity es con print (alias de Debug.Log) | 
+|implements Serializable | [Serializable] | Los corchetes deben ir dentro del namespace y encima de la clase correspondiente |
