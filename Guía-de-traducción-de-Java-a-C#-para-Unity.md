@@ -3,7 +3,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | Expresión Java   | Expresión C#/Unity   | Explicaciones y comentarios  |
 | ---------------- |:--------------------:| ----------------------------:| 
 | @Override        | override             | En C# el sobreescribir no es una anotación sino un modificador del método. Hay que tener en cuenta que el método sea abstracto o virtual para que se pueda sobreescribir luego |
-| (T)              | as T                 | Esta es la forma elegante de hacer el casting en C# |
+| (T)              | as T                 | Esta es la forma elegante de hacer el casting en C#, aunque para castear entre tipos por defecto no funciona así que mejor lo de lo los paréntesis |
 | <A, B>           | Tuple<A, B>          | Aunque en la versión más actual de C#/Unity se pueden hacer tuplas directamente así (A a, B b) |
 | A<? extends T>   | A<R> where R : T     | Son las llamadas "restricciones de tipo genérico". Tiene que ver con el tema de la [covarianza y contravarianza de tipos](https://en.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science)) |
 | A.class.getSimpleName() | nameof(A) | Creo que devuelve el nombre corto de la clase |
