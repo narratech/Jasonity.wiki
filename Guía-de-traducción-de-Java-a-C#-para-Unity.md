@@ -32,6 +32,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | List (isEmpty)     | IList (Count == 0)     | Porque no hay método equivalente | 
 | Map              | IDictionary          | Importante recordar que los interfaces en C# empiezan por I |
 | Map (keySet)     | IDictionary (Keys)         | El atributo equivalente en C# |
+| Method     | MethodInfo      | Se requiere System.Reflection |
 | Object           | object               | En C# object en minúscula es el alias recomendado para System.Object |
 | Object (getClass) | Object (GetType)    | El equivalente en C#. Luego tienes el atributo Name para conseguir el nombre |
 | myMap.put(key, value) | myDictionary[key] = value | Método equivalente entre map y dictionary |
