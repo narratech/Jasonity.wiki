@@ -10,6 +10,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | A...              | params A[]          | Estos son los llamados argumentos variables (varargs) que puede recibir un método y que existen tanto en Java como en C# |
 | Arrays (asList)  | ToList                 | Método que tienen todos los arrays en C# cuando se usa System.Linq |
 | ArrayList        | List                 | El ArrayList que tiene C# desde su creación está obsoleto hoy día |
+| AtomicInteger.incrementedAndGet() | Interlocked.Increment | Métodos equivalentes |
 | boolean          | bool                 | Ojo que es muy fácil de olvidarse de ir cambiando esto |
 | Character        | Char                 | Tipo para caracteres alfanuméricos |
 | Collection       | ICollection          | Importante recordar que los interfaces en C# empiezan por I |
@@ -20,6 +21,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | enum             | Clase inmutable con sus ejemplares estáticos y de sólo lectura | Aquí hablan de enum + extension methods + custom attributes, con un ejemplo y una explicación detallada de [cómo hacer enumerados tan expresivos como los de Java](https://stackoverflow.com/questions/469287/c-sharp-vs-java-enum-for-those-new-to-c)
 | extends          | :                    | El primero en la lista de tipos separados por comas puede ser una clase abstracta, el resto interfaces |
 | for ( : )        | foreach ( in )       | Importante para todo objeto que vaya a ser comparado con otro |
+| value = myMap.get(key) | value = myDictionary.get[key] | Método equivalente entre map y dictionary |
 | hashCode         | GetHashCode          | Importante para todo objeto que vaya a ser comparado con otro |
 | HashMap     | Dictionary     | Con LinkedHashMap también traduciríamos a Dictionary, entiendo. Aunque existen algunas [diferencias a la hora de usarlo](https://stackoverflow.com/questions/1273139/c-sharp-java-hashmap-equivalent) | 
 | instanceof       | is                   | En C# is es preferible a typeof porque no exige que el tipo sea exacto, admite subclases |
@@ -32,6 +34,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | Map (keySet)     | IDictionary (Keys)         | El atributo equivalente en C# |
 | Object           | object               | En C# object en minúscula es el alias recomendado para System.Object |
 | Object (getClass) | Object (GetType)    | El equivalente en C#. Luego tienes el atributo Name para conseguir el nombre |
+| myMap.put(key, value) | myDictionary[key] = value | Método equivalente entre map y dictionary |
 | Reader | TextReader | Y luego se usan subclases como StringReader o StreamReader |
 | RuntimeException | Exception  | Porque creo que en C# no hay obligación de capturar las excepciones en general |
 | Set              | ISet                 | Importante recordar que los interfaces en C# empiezan por I |
@@ -44,7 +47,6 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 |implements Serializable | [Serializable] | Los corchetes deben ir dentro del namespace y encima de la clase correspondiente |
 |... (como paso por parámetro) | params object[] p | "params" es una palabra reservada de C# y "object" puede cambiarse por el tipo correspondiente | 
 | Class.this | this | StackOverflow recomienda preferiblemente no recurrir a esto |
-| str.chartAt(8) | str[8] | Puedes indexar en c# dentro de un string como si fuese un array |
-| myMap.put(key, value) | myDictionary[key] = value | Método equivalente entre map y dictionary |
-| value = myMap.get(key) | value = myDictionary.get[key] | Método equivalente entre map y dictionary |
-| AtomicInteger.incrementedAndGet() | Interlocked.Increment | Métodos equivalentes
+| str.chartAt(8) | str[8] | Puedes indexar en c# dentro de un string como si fuese un array 
+
+
