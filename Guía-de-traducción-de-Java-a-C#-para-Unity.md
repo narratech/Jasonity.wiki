@@ -44,4 +44,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 |implements Serializable | [Serializable] | Los corchetes deben ir dentro del namespace y encima de la clase correspondiente |
 |... (como paso por parámetro) | params object[] p | "params" es una palabra reservada de C# y "object" puede cambiarse por el tipo correspondiente | 
 | Class.this | this | StackOverflow recomienda preferiblemente no recurrir a esto |
-| str.chartAt(8) | str[8] | Puedes indexar en c# dentro de un string como si fuese un array
+| str.chartAt(8) | str[8] | Puedes indexar en c# dentro de un string como si fuese un array |
+| myMap.put(key, value) | myDictionary[key] = value | Método equivalente entre map y dictionary |
+| value = myMap.get(key) | value = myDictionary.get[key] | Método equivalente entre map y dictionary |
+| AtomicInteger.incrementedAndGet() | Interlocked.Increment | Métodos equivalentes
