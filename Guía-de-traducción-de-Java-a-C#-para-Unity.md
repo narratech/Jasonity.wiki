@@ -48,3 +48,4 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | Complmentario a la entrada anterior: c.incrementAndGet() | Interlocked.Increment(ref c) | Hay que añadir "using System.Threading" y añadir la palabra reservada "ref" delate de la variable cuando vaya a usarse |
 | <<T>> T[] function/void(arguments){} | T[] function/void<<T>>(arguments){} | Hay que cambiar de sitio la de claración del tipo |
 | Pattern regex = Pattern.compile(string); | Regex rx = new Regex(@string, RegexOptions.Compiled); | El equivalente C# a la clase Pattern de Java |
+| StringBuffer var | StringBuilder | El equivalente C# de Java StringBuffer, aunque el de C# no está preparado para trabajar con hilos |
