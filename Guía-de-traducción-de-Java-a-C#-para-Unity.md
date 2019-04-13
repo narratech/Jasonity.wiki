@@ -47,3 +47,4 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | private static AtomicInteger c = new AtomicInteger(0) | private static int c = 0 | Declarar como una variable int normal pero obligatorio que sea estática |
 | Complmentario a la entrada anterior: c.incrementAndGet() | Interlocked.Increment(ref c) | Hay que añadir "using System.Threading" y añadir la palabra reservada "ref" delate de la variable cuando vaya a usarse |
 | <T> T[] function/void(arguments){} | T[] function/void<T>(arguments){} | Hay que cambiar de sitio la de claración del tipo |
+| Pattern regex = Pattern.compile(string); | Regex rx = new Regex(@string, RegexOptions.Compiled);
