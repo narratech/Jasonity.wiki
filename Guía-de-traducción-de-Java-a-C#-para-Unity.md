@@ -50,3 +50,4 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | Pattern regex = Pattern.compile(string); | Regex rx = new Regex(@string, RegexOptions.Compiled); | El equivalente C# a la clase Pattern de Java |
 | StringBuffer var | StringBuilder | El equivalente C# de Java StringBuffer, aunque el de C# no está preparado para trabajar con hilos |
 | printStackTrace() | ToString() | Sin más complicaciones|
+| Config.class.getName()| typeof(Config).Name | Equivalente C#|
