@@ -30,6 +30,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | List (isEmpty)     | IList (Count == 0)     | Porque no hay método equivalente | 
 | Map              | IDictionary          | Importante recordar que los interfaces en C# empiezan por I |
 | Map (keySet)     | IDictionary (Keys)         | El atributo equivalente en C# |
+| d = (NombreClase)c.newInstance(); | d = (NombreClase)Activator.CreateInstance(typeof(Type)) | c es una variable de tipo Class y d es una variable del tipo que quieres crear |
 | Object           | object               | En C# object en minúscula es el alias recomendado para System.Object |
 | Object (getClass) | Object (GetType)    | El equivalente en C#. Luego tienes el atributo Name para conseguir el nombre |
 | Reader | TextReader | Y luego se usan subclases como StringReader o StreamReader |
