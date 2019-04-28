@@ -35,6 +35,7 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | Object (getClass) | Object (GetType)    | El equivalente en C#. Luego tienes el atributo Name para conseguir el nombre |
 | Reader | TextReader | Y luego se usan subclases como StringReader o StreamReader |
 | RuntimeException | Exception  | Porque creo que en C# no hay obligación de capturar las excepciones en general |
+| ReplaceAll() | Replace() | Equivalente C# al método ReplaceAll() de la clase String de Java |
 | Set              | ISet                 | Importante recordar que los interfaces en C# empiezan por I |
 | Set (addAll)     | ISet (UnionWith)     | Parece el método equivalente |
 | static final     | static readonly      | En general, aunque para tipos básicos que sean "constantes de verdad" se puede usar const | 
