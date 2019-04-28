@@ -54,3 +54,4 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | printStackTrace() | ToString() | Sin más complicaciones|
 | Config.class.getName()| typeof(Config).Name | Equivalente C#|
 | input = new URL(file).openStream(); | input = File.OpenText(file) | Aunque existe una clase URI en c#, creemos que es más fácil trabajar con strings sin más. Input es una variable de tipo TextReader y file es un string con la ruta del archivo a abrir |
+| File name = new File(path) | FileStram name = File.Create(path) | Versión C# |
