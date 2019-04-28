@@ -56,3 +56,4 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | input = new URL(file).openStream(); | input = File.OpenText(file) | Aunque existe una clase URI en c#, creemos que es más fácil trabajar con strings sin más. Input es una variable de tipo TextReader y file es un string con la ruta del archivo a abrir |
 | File name = new File(path) | FileStram name = File.Create(path) | Versión C# |
 | [En referencia a la entrada anterior] name.exists() | File.Exists(name.ToString()) | En C#, FileStream no tiene la función Exists, la tiene File, así que hay que hacer una pequeña ñapa |
+| [Referenciando también a File] name.getCanonicalFile().toString() | Path.GetFullPath(name.ToString()) | Lo mismo que en la entrada anterior, hay que hacer una pequeña modificación para que funcione |
