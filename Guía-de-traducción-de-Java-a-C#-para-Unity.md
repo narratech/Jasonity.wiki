@@ -57,3 +57,4 @@ Esta es una pequeña guía que explica las dificultades que hemos encontrado al 
 | File name = new File(path) | FileStram name = File.Create(path) | Versión C# |
 | [En referencia a la entrada anterior] name.exists() | File.Exists(name.ToString()) | En C#, FileStream no tiene la función Exists, la tiene File, así que hay que hacer una pequeña ñapa |
 | [Referenciando también a File] name.getCanonicalFile().toString() | Path.GetFullPath(name.ToString()) | Lo mismo que en la entrada anterior, hay que hacer una pequeña modificación para que funcione |
+| (Map<T,T>) map.get(key) | (Dictionary<T,T>) dictionary[key] | Equivalente C# |
